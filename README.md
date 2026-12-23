@@ -60,4 +60,4 @@ dsh plugin --profile desktop add "link:D:/path/to/dsh-instance-manager"
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+本项目的原创内容采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）许可。第三方内容沿用各自的许可证。
